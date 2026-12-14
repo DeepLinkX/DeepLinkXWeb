@@ -1,5 +1,5 @@
 name: deeplink_x_web
-description: "Web implementation of the deeplink_x plugin."
+description: "Web implementation of deeplink_x for Flutter. Opens external links and browser fallbacks from user gestures."
 version: 0.2.0
 
 repository: https://github.com/DeeplinkX/DeeplinkXWeb
